@@ -198,6 +198,6 @@ really want to see as much as possible of it.
 
 ## Thank you, Thomas, for sharing your thoughts and experiences with us.
 
-## What you had told me about physical type setting made me ponder about the technological advancements, and how many things we take for granted. As I effortlessly edited and rearranged this interview, it struck me how much work with text evolved over time and how much harder it must have been.
+## What you had told me about physical type setting made me ponder about the technological advancements, and how many things we nowadays take for granted. As I effortlessly edited and rearranged this interview, it struck me how much work with text evolved over time and how much harder it must have been.
 
 </div>
