@@ -24,7 +24,7 @@ questions.
 
 <div className="interview">
 
-## Hello Thomas! Thank you, for agreeing to this interview.
+## Hello Thomas! Thank you for agreeing to this interview.
 
 ## How did you discover technical communication?
 
@@ -125,7 +125,7 @@ That technical documentation is so much more than just writing content. When I
 present management and other departments with the comprehensive list of skills,
 they get exhausted. And the list takes time to master.
 
-## What is the one thing you would change in your company, if it were possible?
+## What is the one thing you would change in your company if it were possible?
 
 Have the documentation roles as a separate department. We contact almost any
 other department, and having it reside, e.g. in marketing, limits what you can
